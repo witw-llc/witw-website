@@ -1,0 +1,84 @@
+name: Deploy to Fastmail
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fastmail-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Upload explicitly listed website files
+        env:
+          FASTMAIL_USERNAME: ${{ vars.FASTMAIL_USERNAME }}
+          FASTMAIL_FILES_PASSWORD: ${{ secrets.FASTMAIL_FILES_PASSWORD }}
+        shell: bash
+        run: |
+          set +x
+          python3 - <<'PYTHON'
+          import json
+          import os
+          from pathlib import Path
+          import subprocess
+          from urllib.parse import quote
+
+          base = "https://myfiles.fastmail.com/walkinthewoods_llc/"
+          root = Path("site")
+          names = Path("deploy-files.txt").read_text().splitlines()
+          files = []
+          for name in names:
+              if not name:
+                  continue
+              parts = name.split("/")
+              if any(not p or p.startswith(".") for p in parts) or "\\" in name or any(ord(c) < 32 or ord(c) == 127 for c in name):
+                  raise SystemExit("Invalid deployment path in deploy-files.txt")
+              path = root / name
+              if root.is_symlink() or any(p.is_symlink() for p in [path, *path.parents]) or not path.is_file():
+                  raise SystemExit("Deployment manifest must name existing regular files under site/")
+              files.append((name, path))
+          if "index.html" not in [name for name, _ in files]:
+              raise SystemExit("List site/index.html as index.html in deploy-files.txt before deploying")
+          username = os.environ.get("FASTMAIL_USERNAME", "")
+          password = os.environ.pop("FASTMAIL_FILES_PASSWORD", "")
+          if not username or not password or ":" in username or any(ord(c) < 32 or ord(c) == 127 for c in username + password):
+              raise SystemExit("Set FASTMAIL_USERNAME variable and FASTMAIL_FILES_PASSWORD secret in GitHub Actions settings")
+          config = "user = " + json.dumps(username + ":" + password, ensure_ascii=False) + "\n"
+
+          def request(method, url, extra=()):
+              result = subprocess.run([
+                  "curl", "--disable", "--config", "-", "--silent", "--globoff",
+                  "--proto", "=https", "--connect-timeout", "15", "--max-time", "120",
+                  "--output", "/dev/null", "--write-out", "%{http_code}",
+                  "--request", method, *extra, url,
+              ], input=config.encode(), stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+              if result.returncode:
+                  raise SystemExit(f"{method} failed: curl exit {result.returncode}")
+              return int(result.stdout)
+
+          made = set()
+          for name, path in files:
+              parts = name.split("/")
+              for depth in range(1, len(parts)):
+                  directory = "/".join(quote(p, safe="") for p in parts[:depth]) + "/"
+                  if directory not in made:
+                      status = request("MKCOL", base + directory)
+                      if status not in (201, 405):
+                          raise SystemExit(f"MKCOL failed: HTTP {status}")
+                      made.add(directory)
+              url = base + "/".join(quote(p, safe="") for p in parts)
+              status = request("PUT", url, ("--upload-file", str(path.resolve())))
+              if status not in (200, 201, 204):
+                  raise SystemExit(f"PUT failed: HTTP {status}")
+              print(f"Uploaded manifest file: HTTP {status}")
+          PYTHON
