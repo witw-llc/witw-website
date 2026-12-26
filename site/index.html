@@ -3,27 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f9f5">
 <title>Walk in the Woods, LLC</title>
-<meta name="description" content="Walk in the Woods, LLC is an independent software company owned by Neil Obremski. Explore AR3, Savage Lands and Photo Enforced.">
+<meta name="description" content="An independent software studio by Neil Obremski. Meet Withy, explore Savage Lands, and play Photo Enforced.">
+<link rel="icon" href="images/starfish.png" type="image/png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#projects">Skip to projects</a>
-<header class="masthead"><a class="wordmark" href="#">Walk in the Woods<span>, LLC</span></a></header>
-<main>
-<section class="intro" aria-labelledby="intro-title">
-<div class="intro-copy"><h1 id="intro-title">Independent software.<br>A path of our own.</h1><p>Walk in the Woods, LLC is an independent software company owned by Neil Obremski.</p></div>
-<svg class="woods" viewBox="0 0 360 300" aria-hidden="true" focusable="false"><path class="hill" d="M0 225 Q95 178 185 216 T360 205 V300 H0Z"/><g class="trees"><path d="M32 239V30M113 222V4M193 244V46M274 231V10M330 242V65"/><path d="M32 85L9 63M32 111L58 83M32 155L4 134M113 70L78 42M113 101L147 70M113 160L78 130M193 107L169 82M193 141L219 115M274 76L244 48M274 116L303 87M274 161L243 134M330 127L309 105M330 162L353 140"/></g><path class="trail" d="M172 300 Q253 260 222 239 Q198 222 245 214"/></svg>
-</section>
-<section id="projects" class="projects" aria-labelledby="projects-title">
-<h2 id="projects-title">Our projects</h2>
-<div class="project-list">
-<article><p class="kind">Open-source software</p><h3>AR3</h3><p>An open-source freeware toolkit for working with AI agents.</p><a class="project-link" href="https://github.com/witw-llc/ar3">Explore AR3 on GitHub</a></article>
-<article><p class="kind">Game in development</p><h3>Savage Lands</h3><p>A proprietary premium game in development.</p><p class="pending">Alpha link pending verification</p></article>
-<article><p class="kind">Browser game</p><h3>Photo Enforced</h3><p>A playful 3D driving sandbox. Tour the town, try ten different rides, and see what its traffic cameras capture.</p><a class="project-link" href="/photo-enforced/">Play Photo Enforced</a></article>
-</div>
-</section>
+<header class="masthead wrap">
+  <a class="brand" href="/" aria-label="Walk in the Woods home"><img src="images/starfish.png" width="44" height="44" alt=""><span>Walk in the Woods<span class="llc">, LLC</span></span></a>
+  <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#about">About</a></nav>
+</header>
+<main class="wrap">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <h1 id="hero-title">A path of<br>our own.</h1>
+      <p>Independent software for the curious. We build tools that give people their time back, and worlds worth spending time in.</p>
+      <a class="button primary" href="#projects">Explore our projects <span aria-hidden="true">↘</span></a>
+    </div>
+    <figure class="hero-art">
+      <img src="images/goat-and-starfish.png" width="1024" height="1024" alt="The original pencil illustration of a starfish riding a mountain goat">
+      <figcaption>Our original emblem, from 2023.</figcaption>
+    </figure>
+  </section>
+  <section id="projects" class="projects" aria-labelledby="projects-title">
+    <div class="section-head"><h2 id="projects-title">Our projects</h2><p>Useful tools. Playful worlds.</p></div>
+    <article class="withy project">
+      <div class="withy-visual"><img src="images/withy-mark.svg" width="240" height="240" alt=""><span class="withy-wordmark" aria-hidden="true">Withy</span></div>
+      <div class="project-copy">
+        <p class="category">AI agent platform</p>
+        <h3>Withy</h3>
+        <p>Put your AI agents to work as a team. Give them mailboxes, tools, memory and machines you control, so you can step away while the work continues.</p>
+        <a class="button secondary" href="https://withy.walkinthewoods.llc/">Visit Withy <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+    <div class="games">
+      <article class="game project">
+        <div class="game-art savage-art">
+          <svg viewBox="0 0 640 350" role="img" aria-labelledby="savage-art-title" xmlns="http://www.w3.org/2000/svg">
+            <title id="savage-art-title">Illustration of an island with a path and a little shelter</title>
+            <rect width="640" height="350" fill="#b4d0ca"/>
+            <g fill="none" stroke="#dbe7da" stroke-width="1.5" opacity=".8"><path d="M0 42q75 18 142-2t145 8t141-6t212 8M0 88q87-13 157 6t141-5t142-4t200 4M0 286q94 15 174-2t154 4t149-7t163 0M0 316q101 12 176-1t147 9t156-7t161 3"/><path d="M15 236l45 4m520-103 39 3m-49 68 53 2m-522-57-50 4"/></g>
+            <path fill="#779b88" d="M54 173q-15-56 72-100t177-34q57 18 86 35t99 15q74 2 102 57t-27 88q-63 34-114 15t-91 16q-49 37-128 20t-95-49q-24-31-81-63z"/>
+            <path fill="#d4bf92" stroke="#638b70" stroke-width="2" d="M69 167q-8-44 62-84t168-31q38 15 84 37t105 13q58-2 86 48t-21 74q-43 29-106 11t-92 18q-51 34-118 18t-91-45q-28-36-77-59z"/>
+            <path fill="#657f56" d="M86 166q3-37 64-71t153-30q43 20 82 38t105 13q51-1 70 37t-22 60q-34 15-91 3t-98 25q-49 35-108 17t-83-42q-31-39-72-50z"/>
+            <path d="M111 177q58 29 97 3t86 5t64-21t89 10t89 2" stroke="#e0d2a8" stroke-width="11" fill="none" stroke-linecap="round"/>
+            <g fill="#345642" stroke="#244637" stroke-width="2"><path d="M154 110l-20 35h13l-20 21h50l-18-21h13zM196 89l-16 29h10l-15 20h43l-14-20h10zM428 137l-20 31h12l-17 20h51l-20-20h13zM472 127l-13 23h10l-15 20h39l-13-20h9zM395 219l-16 28h10l-13 15h43l-14-15h10z"/></g>
+            <g transform="translate(293 128)"><path d="M-32 37h75l-10 32h-58z" fill="#4f4b32" opacity=".35"/><path d="M-25 12h56v52h-56z" fill="#b2844c" stroke="#533c29" stroke-width="2"/><path d="M-34 18 3-11 40 18z" fill="#794f3a" stroke="#533c29" stroke-width="3"/><path d="M-4 64V36h17v28" fill="#443529"/><path d="M-25 26h56m-56 10h19m19 0h18m-56 10h19m19 0h18" fill="none" stroke="#815e38" stroke-width="2"/></g>
+            <path d="M80 183 32 209" stroke="#563f2d" stroke-width="25" stroke-linecap="square"/><path d="M80 183 32 209" stroke="#cfad77" stroke-width="19"/><path d="M66 177l11 19m-24-13 12 20m-24-13 11 20" fill="none" stroke="#815e3d" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="project-copy"><p class="category"><span class="status-dot"></span> Open alpha</p><h3>Savage Lands</h3><p>Explore an evolving shared world. Build, gather and make your own home, one island at a time. Everyone is welcome to try the alpha.</p><a class="button secondary" href="https://savagelands.up.railway.app/">Try the open alpha <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="game project">
+        <div class="game-art photo-art"><img src="images/photo-enforced.webp" width="1536" height="1024" alt="A toy mail truck, colorful piñata and traffic camera in the Photo Enforced neighborhood" loading="lazy"></div>
+        <div class="project-copy"><p class="category">Browser game</p><h3>Photo Enforced</h3><p>A playful 3D driving sandbox with ten rides, a lively town and cameras that catch all your antics. Jump in and play.</p><a class="button secondary" href="/photo-enforced/">Play Photo Enforced <span aria-hidden="true">↗</span></a></div>
+      </article>
+    </div>
+  </section>
 </main>
-<footer>Walk in the Woods, LLC</footer>
+<footer id="about" class="footer"><div class="wrap footer-inner"><div><strong>Walk in the Woods, LLC</strong><p>An independent software studio founded by Neil Obremski in 2023.</p></div><a href="https://github.com/witw-llc">GitHub ↗</a></div></footer>
 </body>
 </html>

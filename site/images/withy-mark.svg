@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -30 240 240" width="240" height="240" role="img" aria-labelledby="facet-title">
+  <title id="facet-title">Withy — Facet</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .outline { fill: #6295F0; }
+      .facet-fill { fill: #D9E2EE; }
+      .facet-stroke { stroke: #D9E2EE; }
+      .trace-fill { fill: #59DC93; }
+      .trace-stroke { stroke: #59DC93; }
+    }
+  </style>
+  <g transform="translate(4 5.5) scale(.16)">
+    <defs>
+      <mask id="facet-pad-clearance" x="0" y="0" width="1450" height="1100" maskUnits="userSpaceOnUse">
+        <rect width="1450" height="1100" fill="white"/>
+        <circle cx="500" cy="536" r="35" fill="black"/>
+      </mask>
+    </defs>
+    <path class="outline" fill="#163FA0" fill-rule="evenodd" mask="url(#facet-pad-clearance)"
+      d="M40 185L79 150H321L448 517L600 225H849L998 517L1128 150H1371L1410 185L1153 906H871L723 566L575 906H298Z
+         M107 207H274L433 665L633 281H812L1009 665L1170 207H1343L1105 847H924L723 442L521 846H342Z"/>
+    <g class="facet-fill" fill="#A8B4BD">
+      <path d="M40 185L79 150H132L92 184Z M1318 150H1371L1410 185L1358 184Z"/>
+      <path d="M620 228H829L802 254H647Z M305 903L337 863H394L358 902Z M1057 866H1115L1146 903L1094 902Z"/>
+    </g>
+    <g fill="none" class="facet-stroke" stroke="#A8B4BD" stroke-width="4">
+      <path d="M121 174H291 M1159 174H1329 M95 279L195 557 M1354 279L1254 557 M566 807L690 550 M877 805L752 550 M337 865H511 M940 867H1115"/>
+    </g>
+    <g class="trace-fill" fill="#087B48">
+      <!-- Left leg: the plated diamond is the dot of the i. -->
+      <path fill-rule="evenodd" d="M203 229L242 268L203 307L164 268Z M215 268a12 12 0 1 0-24 0a12 12 0 1 0 24 0Z"/>
+      <path d="M192 290H215L216 317L255 343L283 428H255L234 358L194 330Z M259 440H287L291 453H264Z M268 465H296L401 796L378 803Z"/>
+      <!-- The central tap joins the first rising leg. -->
+      <path d="M679 296H705L680 348H655Z M650 360H675L669 374H644Z M637 385H664L517 721L482 744L450 828H427L465 728L498 705Z M515 527H627V545H515Z"/>
+      <!-- Two green tracks form the shoulder of the h. -->
+      <path d="M738 296H763L834 476H889L910 506L975 655H949L889 522L877 501H842L845 564L896 667H870L823 569L820 510Z M875 679H901L908 693H882Z M888 704H914L956 793L935 803Z"/>
+      <!-- Two staggered inputs merge inside the right leg, then descend to the heel. -->
+      <path d="M1166 267H1191L1186 282H1161Z M1156 294H1182L1178 307H1152Z M1274 267H1299L1293 282H1268Z M1262 294H1288L1283 307H1257Z
+               M1148 318H1173L1140 418L1169 467L1215 423L1253 318H1279L1235 438L1179 490L1121 665H1093L1154 483L1114 421Z M1089 677H1117L1112 690H1085Z M1081 702H1108L1076 800L1052 794Z"/>
+    </g>
+    <g fill="none" class="trace-stroke" stroke="#087B48" stroke-width="13">
+      <circle cx="395" cy="810" r="16.5"/><circle cx="500" cy="536" r="16.5"/>
+      <circle cx="956" cy="810" r="16.5"/><circle cx="1061" cy="810" r="16.5"/>
+    </g>
+  </g>
+</svg>
