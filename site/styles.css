@@ -9,3 +9,56 @@
 
 .mammoth{display:grid;grid-template-columns:1.15fr .85fr;min-height:300px;margin-bottom:24px;background:#25221f;border-color:#25221f;color:#e8dcc0}.mammoth-art{overflow:hidden;min-height:100%;background:#3b3027}.mammoth-art img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}.mammoth .project-copy{justify-content:center;padding:clamp(24px,4vw,40px)}.mammoth .category{color:#cdba94;margin-bottom:25px}.mammoth .project-copy h3{margin:0 0 25px;width:100%;max-width:320px}.mammoth-wordmark{width:100%;height:auto}.mammoth .project-copy>p:not(.category){color:#e8dcc0;line-height:1.55;max-width:360px}.mammoth-button{background:#e8dcc0;border:1px solid #e8dcc0;color:#25221f}.mammoth-button:hover{background:#cdba94;border-color:#cdba94}.mammoth a:focus-visible{outline-color:#8cc4d8}
 @media(max-width:620px){.mammoth{grid-template-columns:1fr;margin-bottom:20px;min-height:0}.mammoth-art{aspect-ratio:16/9}.mammoth .project-copy{padding:24px}.mammoth .category{margin-bottom:22px}.mammoth .project-copy h3{max-width:260px;margin-bottom:22px}}
+
+/* Field Notes: graphite, warm drawing paper, and a muted evergreen ink.
+   The original pencil emblem and the projects supply the illustrations. */
+:root{
+  --paper:#f2efe7;--ink:#2e2b27;--muted:#5b554b;--forest:#3f5142;
+  --line:#c9c1b1;--white:#fbf8f0;--wash:#e6e6d8;--width:1190px;
+  --display:Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;
+  --body:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --button-radius:3px;--button-shadow:none
+}
+body{font-family:var(--body);background:var(--paper);color:var(--ink)}
+a:focus-visible{outline-color:var(--forest)}
+.masthead{min-height:83px;border-bottom:1px solid var(--line)}
+.brand{font-family:var(--display);font-weight:700;font-size:clamp(1rem,2.3vw,1.21rem);letter-spacing:-.025em}
+.brand .llc{font-weight:400}
+nav a{font-weight:500}
+.hero{padding:30px 0 38px;min-height:0;grid-template-columns:1.16fr .84fr;gap:20px}
+.hero-copy h1{font-family:var(--display);font-size:clamp(3.9rem,7.3vw,6.45rem);letter-spacing:-.045em;line-height:.94;margin-bottom:22px}
+.hero-copy p{font-size:clamp(1.09rem,1.7vw,1.25rem);margin-bottom:23px;max-width:460px}
+.hero-art img{max-height:365px;max-width:420px}
+.button{border-radius:var(--button-radius);box-shadow:var(--button-shadow);font-weight:600;min-height:46px}
+.primary{background:var(--forest);border-color:var(--forest);color:var(--white)}
+.primary:hover{background:var(--ink);border-color:var(--ink)}
+.secondary{background:transparent;color:var(--forest);border-color:var(--forest)}
+.secondary:hover{background:var(--wash)}
+.projects{padding-top:22px}
+.section-head{margin-bottom:18px}
+.section-head h2{font-family:var(--display);font-size:2rem;letter-spacing:-.035em;font-weight:400}
+.project{background:var(--white);border-color:var(--line)}
+.mammoth{grid-template-columns:1.25fr .75fr;background:#25221f;color:#e8dcc0;border-color:#25221f;min-height:315px}
+.mammoth .project-copy h3{max-width:300px}
+.mammoth .project-copy .category{font-weight:500}
+.mammoth-button{box-shadow:none}
+.project-copy h3{font-family:var(--display);font-size:clamp(1.9rem,3vw,2.7rem);font-weight:700;letter-spacing:-.025em}
+.project-copy .category{font-weight:500}
+.games{margin-bottom:24px}
+.withy{margin:0;min-height:240px}
+.withy-visual{background:#e2e6df}
+.footer{background:var(--white)}
+.footer strong{font-family:var(--display);font-size:1.1rem}
+.footer-links{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+@media(max-width:800px){.hero{padding:30px 0 35px}.hero-art img{max-height:310px}.mammoth{grid-template-columns:1.1fr .9fr}}
+@media(max-width:620px){
+  .masthead{min-height:72px}.brand{font-size:.98rem}nav{gap:13px}
+  .hero{grid-template-columns:1fr;gap:6px;padding:36px 0 24px}
+  .hero-copy h1{font-size:clamp(3.65rem,14vw,5rem);margin-bottom:17px}
+  .hero-copy p{font-size:1.05rem;margin-bottom:19px}
+  .hero-art img{max-width:235px;max-height:235px}
+  .mammoth{grid-template-columns:1fr;min-height:0}
+  .section-head h2{font-size:1.65rem}
+  .games{margin-bottom:20px}
+  .footer-links{gap:20px}
+}
