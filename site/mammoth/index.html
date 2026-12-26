@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#25221f">
 <title>MAMMOTH | Walk in the Woods</title>
-<meta name="description" content="A first look at MAMMOTH, a first-person game of exploration, memory and quiet wonder, in development at Walk in the Woods.">
+<meta name="description" content="Watch the cinematic teaser for MAMMOTH, a first-person game of exploration, memory and quiet wonder, in development at Walk in the Woods.">
 <meta property="og:title" content="MAMMOTH — There are no giants.">
 <meta property="og:description" content="A first look at a strange country waking from the ice.">
 <meta property="og:image" content="https://walkinthewoods.llc/mammoth/images/grandfather-plough.webp">
@@ -17,20 +17,23 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="studio wrap"><a href="../" class="back"><span aria-hidden="true">←</span> Walk in the Woods</a><a href="#gallery">Concept art</a></header>
+<header class="studio wrap"><a href="../" class="back"><span aria-hidden="true">←</span> Walk in the Woods</a><nav aria-label="MAMMOTH navigation"><a href="#teaser">Teaser</a><a href="#gallery">Gallery</a></nav></header>
 <main id="main">
   <section class="intro wrap" aria-labelledby="title">
-    <p class="status">In development · First look</p>
+    <p class="status">In development · Cinematic teaser</p>
     <h1 id="title"><img class="wordmark" src="images/wordmark.png" width="2048" height="276" alt="MAMMOTH"></h1>
     <p class="tagline">There are no giants.</p>
   </section>
-  <figure class="opening wrap">
-    <a class="art-link cover" data-gallery data-title="Grandfather Plough" href="images/grandfather-plough.webp">
-      <img src="images/grandfather-plough.webp" width="1600" height="900" alt="A village of glowing houses sits on the back of a vast walking machine at dusk." fetchpriority="high">
-      <span class="expand" aria-hidden="true">View artwork ↗</span>
-    </a>
-    <figcaption><span>Grandfather Plough</span><span>Development concept art</span></figcaption>
-  </figure>
+  <section class="opening wrap" id="teaser" aria-labelledby="teaser-title">
+    <figure class="teaser">
+      <video controls playsinline preload="none" poster="images/first-encounter.webp" width="1280" height="720" aria-label="MAMMOTH cinematic teaser" aria-describedby="teaser-description">
+        <source src="media/mammoth-teaser.mp4" type="video/mp4">
+        <p>Your browser does not support embedded video. <a href="media/mammoth-teaser.mp4">Watch the teaser (MP4)</a>.</p>
+      </video>
+      <figcaption><span id="teaser-title">MAMMOTH — Cinematic teaser</span><span>35 seconds · Sound on</span></figcaption>
+    </figure>
+    <p id="teaser-description" class="teaser-description">A frozen world awakens: ancient silhouettes in the ice, a meeting at a glacier cave, firelight, a sudden clash, and a glimpse of a vast walking village. Original music and sound effects; no spoken dialogue.</p>
+  </section>
   <section class="story wrap" aria-labelledby="story-title">
     <h2 id="story-title">A strange country coming back to life.</h2>
     <div class="story-copy">
@@ -40,8 +43,20 @@
     </div>
   </section>
   <section class="gallery wrap" id="gallery" aria-labelledby="gallery-title">
-    <div class="section-title"><div><h2 id="gallery-title">The world of MAMMOTH</h2><p>Early concept art from the thawing lands of the Selvage. Select any image for a closer look.</p></div><span class="count">7 scenes, including the cover</span></div>
+    <div class="section-title"><div><h2 id="gallery-title">The world of MAMMOTH</h2><p>Concept art and selected teaser stills from the thawing lands of the Selvage. Select any image for a closer look.</p></div><span class="count">11 scenes</span></div>
     <div class="grid">
+      <figure class="wide">
+        <a class="art-link" data-gallery data-title="The glacier" href="images/the-glacier.webp"><img src="images/the-glacier.webp" width="1280" height="720" loading="lazy" alt="Immense shadowy figures appear within a sheer blue wall of glacial ice."><span class="expand" aria-hidden="true">↗</span></a>
+        <figcaption><span>The glacier</span><span class="media-kind">Teaser still</span></figcaption>
+      </figure>
+      <figure>
+        <a class="art-link" data-gallery data-title="The axe in the ice" href="images/axe-in-ice.webp"><img src="images/axe-in-ice.webp" width="1280" height="720" loading="lazy" alt="From a first-person view framed by engraved tusks, two hands reach toward an axe encased in ice."><span class="expand" aria-hidden="true">↗</span></a>
+        <figcaption><span>The axe in the ice</span><span class="media-kind">Teaser still</span></figcaption>
+      </figure>
+      <figure>
+        <a class="art-link" data-gallery data-title="First encounter" href="images/first-encounter.webp"><img src="images/first-encounter.webp" width="1280" height="720" loading="lazy" alt="A towering mammoth-helmed figure stands in shallow water outside a blue ice cave, facing a child."><span class="expand" aria-hidden="true">↗</span></a>
+        <figcaption><span>First encounter</span><span class="media-kind">Teaser still</span></figcaption>
+      </figure>
       <figure class="wide">
         <a class="art-link" data-gallery data-title="Quiet wonder" href="images/quiet-wonder.webp"><img src="images/quiet-wonder.webp" width="1280" height="720" loading="lazy" alt="Two figures follow a trail toward a distant walking machine and a monumental wall of ice."><span class="expand" aria-hidden="true">↗</span></a>
         <figcaption>Quiet wonder</figcaption>
@@ -58,19 +73,27 @@
         <a class="art-link" data-gallery data-title="The Low Fires" href="images/low-fires.webp"><img src="images/low-fires.webp" width="1600" height="900" loading="lazy" alt="People gather around a warm fire outside bone-framed dwellings as the mammoth-helmed figure kneels nearby."><span class="expand" aria-hidden="true">↗</span></a>
         <figcaption>The Low Fires</figcaption>
       </figure>
-      <figure>
+      <figure class="wide">
         <a class="art-link" data-gallery data-title="Beasts of the thaw" href="images/elk.webp"><img src="images/elk.webp" width="1600" height="900" loading="lazy" alt="An antlered elk stands on a broad grassy plain between patches of snow."><span class="expand" aria-hidden="true">↗</span></a>
         <figcaption>Beasts of the thaw</figcaption>
+      </figure>
+      <figure>
+        <a class="art-link" data-gallery data-title="Barrowbear" href="images/barrowbear.webp"><img src="images/barrowbear.webp" width="1280" height="720" loading="lazy" alt="A bear with earth, grass and trees on its back emerges before a small figure."><span class="expand" aria-hidden="true">↗</span></a>
+        <figcaption><span>Barrowbear</span><span class="media-kind">Teaser still</span></figcaption>
       </figure>
       <figure>
         <a class="art-link" data-gallery data-title="Sudden weight" href="images/sudden-weight.webp"><img src="images/sudden-weight.webp" width="960" height="540" loading="lazy" alt="The mammoth-helmed figure faces an enormous bear beneath a twilight sky."><span class="expand" aria-hidden="true">↗</span></a>
         <figcaption>Sudden weight</figcaption>
       </figure>
+      <figure class="wide">
+        <a class="art-link" data-gallery data-title="Grandfather Plough" href="images/grandfather-plough.webp"><img src="images/grandfather-plough.webp" width="1600" height="900" loading="lazy" alt="A village of glowing houses sits on the back of a vast walking machine at dusk."><span class="expand" aria-hidden="true">↗</span></a>
+        <figcaption>Grandfather Plough</figcaption>
+      </figure>
     </div>
   </section>
 </main>
 <footer class="wrap footer"><p>MAMMOTH is in development at Walk in the Woods, LLC. Art and details may change.</p><a href="../#projects">Explore our other projects</a></footer>
-<dialog id="viewer" aria-label="Concept art gallery">
+<dialog id="viewer" aria-label="MAMMOTH gallery">
   <div class="viewer-top"><span id="viewer-position" aria-live="polite"></span><button type="button" id="viewer-close" aria-label="Close gallery">Close <span aria-hidden="true">×</span></button></div>
   <figure class="viewer-figure"><img id="viewer-image" alt=""><figcaption id="viewer-caption"></figcaption></figure>
   <div class="viewer-controls"><button id="viewer-prev" type="button" aria-label="Previous picture">← Previous</button><button id="viewer-next" type="button" aria-label="Next picture">Next →</button></div>

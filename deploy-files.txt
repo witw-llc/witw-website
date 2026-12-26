@@ -14,6 +14,11 @@ mammoth/images/quiet-wonder.webp
 mammoth/images/scrimshaw.webp
 mammoth/images/sudden-weight.webp
 mammoth/images/wordmark.png
+mammoth/images/the-glacier.webp
+mammoth/images/axe-in-ice.webp
+mammoth/images/first-encounter.webp
+mammoth/images/barrowbear.webp
+mammoth/media/mammoth-teaser.mp4
 mammoth/mammoth.css
 mammoth/index.html
 index.html
