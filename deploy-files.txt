@@ -1,2 +1,8 @@
 index.html
 styles.css
+images/goat-and-starfish.png
+images/starfish.png
+images/withy-mark.svg
+images/photo-enforced.webp
+fonts/withy-wordmark.woff2
+fonts/space-grotesk-ofl.txt
