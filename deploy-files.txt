@@ -3,6 +3,7 @@ images/goat-and-starfish.png
 images/starfish.png
 images/withy-mark.svg
 images/photo-enforced.webp
+images/share-card.jpg
 fonts/withy-wordmark.woff2
 fonts/space-grotesk-ofl.txt
 mammoth/gallery.js
@@ -14,6 +15,7 @@ mammoth/images/quiet-wonder.webp
 mammoth/images/scrimshaw.webp
 mammoth/images/sudden-weight.webp
 mammoth/images/wordmark.png
+mammoth/images/share-card.jpg
 mammoth/images/the-glacier.webp
 mammoth/images/axe-in-ice.webp
 mammoth/images/first-encounter.webp
