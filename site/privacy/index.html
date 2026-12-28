@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f2efe7">
+<title>Privacy Policy | Walk in the Woods, LLC</title>
+<meta name="description" content="Privacy and Google account data handling for the Walk in the Woods website and Withy.">
+<link rel="canonical" href="https://walkinthewoods.llc/privacy/">
+<link rel="icon" href="/images/starfish.png" type="image/png">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead wrap">
+  <a class="brand" href="/" aria-label="Walk in the Woods home"><img src="/images/starfish.png" width="44" height="44" alt=""><span>Walk in the Woods<span class="llc">, LLC</span></span></a>
+  <nav aria-label="Main navigation"><a href="/withy/">Withy</a><a href="/#about">Contact</a></nav>
+</header>
+<main id="main" class="wrap legal-page">
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated December 27, 2026</p>
+  <p>Walk in the Woods, LLC ("we" or "us") develops Withy, self-hosted software for managing AI agents. This policy describes this informational website and the Google account connection in Withy, including our private Withy installation. Withy is not a public multi-tenant hosted service. Operators of their own Withy installations control their own data and Google OAuth clients.</p>
+  <h2>Information we handle</h2>
+  <p>Our informational website does not require an account. Its hosting provider may process ordinary request information such as IP addresses to serve and secure the website. If you contact us, we receive the information you choose to send so we can respond.</p>
+  <p>Withy stores the account, mailbox, message, attachment, configuration and operational information needed to provide the features its operator selects. When an operator authorizes a Google account connection to provision Google Colab compute, Withy accesses:</p>
+  <ul>
+    <li>The Google account email address, used to identify the connected account.</li>
+    <li>OAuth access and refresh tokens, used to authorize the requested Colab operations.</li>
+    <li>Colab runtime identifiers, machine or accelerator settings, status and temporary proxy access information, used to allocate, connect to, check, keep alive and release runtimes.</li>
+  </ul>
+  <p>The connection requests Google OpenID and email access and the Cloud Platform and Colab permissions for these purposes. This OAuth connection does not request access to Gmail, Drive files, Calendar, Contacts or other Google Workspace content.</p>
+  <h2>How we use and share information</h2>
+  <p>Google data is used solely to identify the connected account and provide the operator-requested Colab runtime management features. We do not sell Google user data, use it for advertising, or send it to AI providers. We do not use data obtained from Google APIs to develop, improve, train or fine-tune generalized or non-personalized AI or machine learning models.</p>
+  <p>The Withy server exchanges the information needed for these operations with Google. If the operator enables encrypted backups, the workspace database may be copied in encrypted form to the operator-selected storage provider. We do not otherwise disclose Google user data to third parties, except as required by law or necessary for security, consistent with the permissions and restrictions of the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>. Withy's use and transfer of information obtained from Google APIs adheres to that policy, including its Limited Use requirements.</p>
+  <p>Separately, operators can choose third-party tools, AI providers or compute Hosts to process their workspace content for their own tasks. Those connections are distinct from the Google OAuth data described above and are governed by their own providers' policies.</p>
+  <h2>Storage, security and deletion</h2>
+  <p>The connected Google email and encrypted refresh token are retained on the Withy server while the account is connected. OAuth client secrets and refresh tokens are encrypted at rest; short-lived access and runtime proxy tokens are kept in memory, not stored in the workspace database. Google OAuth credentials are not sent to provisioned Hosts. Requests to Google use HTTPS.</p>
+  <p>Operators can disconnect under Settings → Accounts using Clear sign-in, or delete the Google account from Withy. This removes the stored sign-in credentials and connected email from the active account. To revoke the Google authorization itself, also remove Withy's access in <a href="https://myaccount.google.com/permissions">your Google Account third-party connections</a>. Release any Colab runtimes you no longer need. Runtime identifiers and machine settings are kept as Host metadata for runtime management. Operational audit entries and previous encrypted backups are retained according to the operator's configured audit and backup retention and removed when pruned. Self-hosted operators manage retention and deletion of their own workspace data.</p>
+  <p>To ask about, access or request deletion of data in the installation we operate, contact <a href="mailto:masta@gibdon.com">masta@gibdon.com</a>. We will handle requests consistent with applicable law; information may need to be retained where legally required.</p>
+  <h2>Changes</h2>
+  <p>We will publish updates here. If we change our use of Google data, we will notify affected users and seek renewed consent before using it for a new purpose as required by Google's policy.</p>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><div><strong>Walk in the Woods, LLC</strong></div><div class="footer-links"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="mailto:masta@gibdon.com">Contact</a></div></div></footer>
+</body>
+</html>

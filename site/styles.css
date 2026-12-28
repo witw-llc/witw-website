@@ -62,3 +62,15 @@ nav a{font-weight:500}
   .games{margin-bottom:20px}
   .footer-links{gap:20px}
 }
+
+/* Readable, public product and policy pages. */
+.legal-page{max-width:800px;padding-block:clamp(40px,7vw,84px) 70px}
+.legal-page h1{font-family:var(--display);font-size:clamp(2.35rem,6vw,3.8rem);letter-spacing:-.035em;line-height:1.12;margin:0 0 16px;font-weight:400}
+.legal-page .updated{color:var(--muted);font-size:.9rem;margin:0 0 32px}
+.legal-page h2{font-family:var(--display);font-size:1.45rem;line-height:1.25;margin:32px 0 10px}
+.legal-page p,.legal-page li{max-width:65ch;margin-block:0 13px;overflow-wrap:anywhere}
+.legal-page ul{padding-inline-start:1.4em}
+.legal-page a:not(.button),.withy-about{color:var(--forest);text-decoration:underline}
+.legal-page .product-mark{width:80px;height:80px;margin-bottom:24px}
+.withy-about{font-size:.9rem;margin-top:12px}
+@media(max-width:620px){.legal-page{padding-block:36px 52px}.legal-page h2{margin-top:26px}}
