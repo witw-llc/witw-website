@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f2efe7">
+<title>Privacy Policy | Walk in the Woods, LLC</title>
+<meta name="description" content="Privacy practices for Walk in the Woods, LLC, our websites, games and software.">
+<link rel="canonical" href="https://walkinthewoods.llc/privacy/">
+<link rel="icon" href="/images/starfish.png" type="image/png">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead wrap">
+  <a class="brand" href="/" aria-label="Walk in the Woods home"><img src="/images/starfish.png" width="44" height="44" alt=""><span>Walk in the Woods<span class="llc">, LLC</span></span></a>
+  <nav aria-label="Main navigation"><a href="/withy/">Withy</a><a href="/#about">Contact</a></nav>
+</header>
+<main id="main" class="wrap legal-page">
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated December 27, 2026</p>
+  <p>Walk in the Woods, LLC ("we" or "us") develops and operates websites, software and games. This policy describes how we handle personal information in the products and services we provide. The product-specific notices below supplement this policy and describe practices unique to those products.</p>
+  <h2>Information we handle and why</h2>
+  <p>We use information to operate and support our services, provide the features you choose, communicate with you, maintain security and comply with the law. The amount of information we handle depends on the product you use:</p>
+  <ul>
+    <li><strong>Websites and contact:</strong> Our informational website does not require an account. Hosting services may process ordinary request information, such as IP addresses, to deliver and secure pages. If you contact us, we receive the information you choose to send so we can respond.</li>
+    <li><strong>Games:</strong> MAMMOTH and Photo Enforced run in your browser without a player account. Browser storage may retain game settings or local progress and records, including the Photo Enforced album. You can remove that local data through your browser. Savage Lands is a shared online world that retains character state and identifies returning browsers; optional accounts store information needed to sign in and retain a character. Some character information is visible to other players. Its separate <a href="https://savagelands.up.railway.app/privacy">Savage Lands privacy notice</a> describes account data, cookies, gameplay records, age-related practices, service providers, retention and account deletion in detail.</li>
+    <li><strong>Software:</strong> Withy handles account, mailbox, message, attachment, configuration and operational data on the installation where it runs. See the Withy-specific information below.</li>
+  </ul>
+  <h2>Sharing and connected services</h2>
+  <p>We use service providers to operate our products, such as hosting, storage and sign-in email services. When you choose to connect an external service, information needed for the requested feature may be processed by that service under its own terms and privacy policy. We may disclose information when required by law or necessary to protect security, rights or safety. We do not sell personal information.</p>
+  <h2>Security, retention and your choices</h2>
+  <p>We take reasonable steps to protect information. We retain it as needed for the features and services described here, security, account management or legal obligations; product-specific notices describe applicable retention and deletion practices. Where supported, you can manage information in product settings, disconnect external accounts or delete your account. Copies in backups or operational records may remain for their applicable retention periods.</p>
+  <p>To ask about or request access, correction or deletion of information we hold, contact <a href="mailto:masta@gibdon.com">masta@gibdon.com</a>. We handle requests consistent with applicable law. If you operate your own installation of software, you control the data in that installation. Parents or guardians who have questions about a child's information can also contact us.</p>
+  <h2 id="withy">Withy and Google account connections</h2>
+  <p>Withy is self-hosted software for managing AI agents. Our private Withy installation is not a public multi-tenant hosted service. Operators of their own installations control their own data and Google OAuth clients.</p>
+  <p>When an operator authorizes a Google account connection to provision Google Colab compute, Withy accesses:</p>
+  <ul>
+    <li>The Google account email address, used to identify the connected account.</li>
+    <li>OAuth access and refresh tokens, used to authorize the requested Colab operations.</li>
+    <li>Colab runtime identifiers, machine or accelerator settings, status and temporary proxy access information, used to allocate, connect to, check, keep alive and release runtimes.</li>
+  </ul>
+  <p>The connection requests Google OpenID and email access and the Cloud Platform and Colab permissions for these purposes. This OAuth connection does not request access to Gmail, Drive files, Calendar, Contacts or other Google Workspace content.</p>
+  <h3>Google data use and sharing</h3>
+  <p>Google data is used solely to identify the connected account and provide the operator-requested Colab runtime management features. We do not sell Google user data, use it for advertising, or send it to AI providers. We do not use data obtained from Google APIs to develop, improve, train or fine-tune generalized or non-personalized AI or machine learning models.</p>
+  <p>The Withy server exchanges the information needed for these operations with Google. If the operator enables encrypted backups, the workspace database may be copied in encrypted form to the operator-selected storage provider. We do not otherwise disclose Google user data to third parties, except as required by law or necessary for security, consistent with the permissions and restrictions of the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>. Withy's use and transfer of information obtained from Google APIs adheres to that policy, including its Limited Use requirements.</p>
+  <p>Separately, operators can choose third-party tools, AI providers or compute Hosts to process their workspace content for their own tasks. Those connections are distinct from the Google OAuth data described above and are governed by their own providers' policies.</p>
+  <h3>Google data storage, security and deletion</h3>
+  <p>The connected Google email and encrypted refresh token are retained on the Withy server while the account is connected. OAuth client secrets and refresh tokens are encrypted at rest; short-lived access and runtime proxy tokens are kept in memory, not stored in the workspace database. Google OAuth credentials are not sent to provisioned Hosts. Requests to Google use HTTPS.</p>
+  <p>Operators can disconnect under Settings → Accounts by choosing Disconnect and confirming Clear sign-in, or delete the Google account from Withy. This removes the stored sign-in credentials and connected email from the active account. To revoke the Google authorization itself, also remove Withy's access in <a href="https://myaccount.google.com/permissions">your Google Account third-party connections</a>. Release any Colab runtimes you no longer need. Runtime identifiers and machine settings are kept as Host metadata for runtime management. Operational audit entries and previous encrypted backups are retained according to the operator's configured audit and backup retention and removed when pruned. Self-hosted operators manage retention and deletion of their own workspace data.</p>
+  <h2>Changes</h2>
+  <p>We will publish updates here and supplement them as our products change. If we change our use of Google data, we will notify affected users and seek renewed consent before using it for a new purpose as required by Google's policy. For questions, contact <a href="mailto:masta@gibdon.com">masta@gibdon.com</a>.</p>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><div><strong>Walk in the Woods, LLC</strong></div><div class="footer-links"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="mailto:masta@gibdon.com">Contact</a></div></div></footer>
+</body>
+</html>

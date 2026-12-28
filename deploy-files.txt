@@ -23,4 +23,7 @@ mammoth/images/barrowbear.webp
 mammoth/media/mammoth-teaser.mp4
 mammoth/mammoth.css
 mammoth/index.html
+privacy/index.html
+terms/index.html
+withy/index.html
 index.html
